@@ -1,0 +1,16 @@
+{
+  "name": "K Line – Goods In Transit Report",
+  "short_name": "K Line GIT",
+  "description": "Weekly Goods In Transit & Delivered POs – K Line / Clear X Aligners",
+  "id": "/kline-git-report/",
+  "start_url": "/kline-git-report/",
+  "scope": "/kline-git-report/",
+  "display": "standalone",
+  "background_color": "#0f1117",
+  "theme_color": "#1a1d27",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
